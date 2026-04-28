@@ -37,12 +37,12 @@
         <dependency>
             <groupId>org.axonframework</groupId>
             <artifactId>axon-spring-boot-starter</artifactId>
-            <version>4.9.0</version>
+            <version>4.9.1</version>
         </dependency>
         <dependency>
             <groupId>org.axonframework</groupId>
             <artifactId>axon-spring</artifactId>
-            <version>4.9.0</version> <!-- 確保與你的 starter 版本一致 -->
+            <version>4.9.1</version> <!-- 確保與你的 starter 版本一致 -->
         </dependency>
         <!-- Spring Data JPA: 用於操作讀取端資料表 -->
         <dependency>

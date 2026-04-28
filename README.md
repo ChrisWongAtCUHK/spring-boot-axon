@@ -6,9 +6,11 @@ docker run -d --name axonserver -p 8024:8024 -p 8124:8124 axoniq/axonserver
 ```
 For  Mac M1/M2/M3 (Apple Silicon)
 ```
+docker rm -f axonserver
 docker run -d --name axonserver \
   --platform linux/x86_64 \
   -p 8024:8024 -p 8124:8124 \
+  -e AXONIQ_AXONSERVER_STANDALONE=true \
   axoniq/axonserver
 ```
 ## Post
