@@ -1,4 +1,10 @@
 # Docker on Red Hat Developer
+
+## Axon Server
+```
+docker run -d --name axonserver -p 8024:8024 -p 8124:8124 axoniq/axonserver
+```
+
 ## Build
 ```
 docker build -t spring-boot-axon .
