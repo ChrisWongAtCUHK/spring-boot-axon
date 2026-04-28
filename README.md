@@ -4,12 +4,11 @@
 ```
 docker run -d --name axonserver -p 8024:8024 -p 8124:8124 axoniq/axonserver
 ```
-
 ## Build
 ```
 docker build -t spring-boot-axon .
 ```
-## Run with environment variable
+## Run
 ```
 docker run -p 8080:8080 spring-boot-axon
 ```

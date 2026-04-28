@@ -39,6 +39,17 @@
             <artifactId>axon-spring-boot-starter</artifactId>
             <version>4.9.0</version>
         </dependency>
+        <!-- Spring Data JPA: 用於操作讀取端資料表 -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-data-jpa</artifactId>
+        </dependency>
+        <!-- H2 Database: 開發用的記憶體資料庫 -->
+        <dependency>
+            <groupId>com.h2database</groupId>
+            <artifactId>h2</artifactId>
+            <scope>runtime</scope>
+        </dependency>
     </dependencies>
 
     <build>
