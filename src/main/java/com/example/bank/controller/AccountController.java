@@ -34,7 +34,7 @@ public class AccountController {
     return commandGateway.send(new CreateAccountCommand(id, Long.parseLong(body.get("balance").toString())));
   }
 
-  @GetMapping("/{id}")
+  @GetMapping("/accounts/{id}")
   public CompletableFuture<AccountView> getAccount(@PathVariable String id) {
     // 使用 QueryGateway 發送查詢請求
     ResponseType<AccountView> responseType = ResponseTypes.instanceOf(AccountView.class);

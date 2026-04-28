@@ -11,6 +11,10 @@ docker run -d --name axonserver \
   -p 8024:8024 -p 8124:8124 \
   axoniq/axonserver
 ```
+## Post
+```
+curl -X POST http://localhost:8080/accounts -H "Content-Type: application/json" -d '{"balance": 1000}'
+```
 ## Build
 ```
 docker build -t spring-boot-axon .
