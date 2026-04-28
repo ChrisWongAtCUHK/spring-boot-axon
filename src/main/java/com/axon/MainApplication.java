@@ -12,7 +12,7 @@ import java.util.Map;
 public class MainApplication {
     @GetMapping("/")
     public String index(Map<String, Object> model) {
-        model.put("message", "This is a test");
+        model.put("message", "Spring Boot Axon Framework get start");
         return "index";
     }
 
